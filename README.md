@@ -4,8 +4,8 @@ Tenrai Improvement Proposals (TIPs) specify changes to consensus rules, networki
 
 | Proposal | Type | Status |
 | --- | --- | --- |
-| [Native UTXO conditions V1](tip-draft-native-utxo-locks.md) | Consensus | Draft |
-| [Private transfers (TSP-2)](tip-draft-private-transfers.md) | Consensus | Draft |
+| [TIP-0001 Native UTXO conditions V1](tip-0001.md) | Consensus | Final |
+| [TIP-0002 Private transfers (TSP-2)](tip-0002.md) | Consensus | Final |
 
 ## Proposals
 
