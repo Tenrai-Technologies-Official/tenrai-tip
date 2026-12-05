@@ -111,4 +111,4 @@ The node implementation uses `tenrai-traidag`, `tenrai-tsp2-verifier`,
 `tsp2-*.json` files in `tenrai-test-vectors` specify reference inputs.
 Integration checks cover all three statement classes, issued value across cuts,
 and state recovery after a restart or from a snapshot.
-Wallet conventions are described in the [private accounts draft](https://github.com/Tenrai-Technologies-Official/tenrai-tcc/blob/main/tcc-draft-private-accounts.md).
+Wallet conventions are described in the [TCC-0010](https://github.com/Tenrai-Technologies-Official/tenrai-tcc/blob/main/tcc-0010.md).
